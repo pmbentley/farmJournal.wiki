@@ -1,0 +1,3 @@
+* The website is easy to use, with obvious prompts like a brightening when an image is rolled over, indicating its function. 
+* The website is welcoming and warm with rich image content and a soft patterned background on the home page. This sets the tone for the experience.
+* As mentioned, there is no strict rule for "reading" the content, but there is a sequence because there is a story which unfolds experientially through interaction with the site. A user can learn about planting and harvesting a Northeastern garden, can follow a recipe to cook a vegetable pasta meal, and can use the maps to plan a trip to the Beaver Valley region.
