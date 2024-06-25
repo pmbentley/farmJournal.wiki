@@ -1,1 +1,1 @@
-[Wireframe.pdf](https://github.com/user-attachments/files/15978270/Wireframe.pdf)
+![wireframe](https://drive.google.com/file/d/1KngN9wnTLRlqQL1XkVKGACjoOTb9ApVN/view?usp=sharing)
