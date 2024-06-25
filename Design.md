@@ -1,1 +1,2 @@
-![wireframe](https://drive.google.com/file/d/1KngN9wnTLRlqQL1XkVKGACjoOTb9ApVN/view?usp=sharing)
+
+![Wireframe](https://github.com/pmbentley/farmJournal/assets/58487780/2ad4c5cd-dc9a-4335-84b5-181e4e548c24)
