@@ -1,5 +1,5 @@
-Requirements
-Features
-Wireframe
-User experience
-Evaluation
+* Requirements
+* Features
+* Wireframe
+* User experience
+* Evaluation
