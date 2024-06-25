@@ -1,1 +1,0 @@
-This wireframe diagram shows the functionality of the farm journal pages.
