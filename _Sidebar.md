@@ -1,5 +1,5 @@
 * Requirements
+* Design
 * Features
-* Wireframe
 * User experience
 * Evaluation
