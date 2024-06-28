@@ -6,6 +6,7 @@ The journal tells a story of gardening and living through four vignettes that de
 The user encounters the story visually and associatively, free to choose which vignette - including maps of the area - to explore.
 ## 2. Design
 ![wireframe](https://github.com/pmbentley/farmJournal/blob/mainJune22/Wireframe.png)
+## 3. Features
 
 
 
