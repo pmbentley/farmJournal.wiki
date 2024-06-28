@@ -1,6 +1,6 @@
 Welcome to the farmJournal wiki!
 <!-- toc -->
-## Section 1
+## Requirements
 <a name="Requirements"></a>
 
 
