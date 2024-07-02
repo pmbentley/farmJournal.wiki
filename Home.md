@@ -21,6 +21,16 @@ Welcome to the farmJournal wiki!
 * Much later, as I was writing my dissertation investigating patterns on made objects, I decided to try to learn coding so I could write knowledgeably about it. This adventure started with Khan Academy's Summer of Code, which is based on Processing, a JavaScript library. I had no idea what HTML and CSS were, and that I should learn them first!
 * This current course started right with a review of the basics. I see, for example, the importance of logic in programming; I had found that part of my first year Philosophy course challenging and still struggle with the concepts. An iPad game that teaches Swift for iOS helped because it is all logic and practicing logic. After all, logic gates are fundamental to the operation of computers: true/false, on/off, open/closed; and they are fundamental to weaving too (up/down).
 * In this course, I have learned how to program with these basics and then have been introduced to many new server-side languages and implementations. The pace has been fierce and I feel myself to be still in the early stages of proficiency or even comfort with these new programming skills. The work continues but at least I am (slightly) past the elementary level in my learning all about this fascinating field.
+* ## 6. Tech Specs (information architecture)
+* The 5 linked webpages are built with HTML.
+* For CSS styling there is both a .css page and a link to a w3schools CSS framework.
+* JavaScript is used to display the current date and time on the home page and also to show the current month on the "Cooking" page.
+* A PHP linked file responds to the submit button in the feedback form on the home page. This PHP file, "process_form.php," is copied from the example in the PHP exercise doc supplied by the course.
+* A "farmJournal" MySQL database has two tables, set up in phpMyAdmin, which populate the tables on the "Cooking" and "Harvesting" pages. The links are in the corresponding php files.
+* There is no React code on the webpages. I have included the code for a "Todo" exercise that I completed (in "App.js" and "Todo.js" plus a screenshot showing how it appears on localhost) on the main branch.
+* As an example of an API I put a link to Open Street Map on the Home page.
+* I have not yet deployed the website to a public server. Therefore, the main branch includes screenshots of how the pages look on localhost.
+* For version control, the branches show the stages and development of my web project, starting with the HTML exercise branch. The main branch has the summative code along with the screenshots.
 
 
 
