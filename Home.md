@@ -27,7 +27,7 @@ Welcome to the farmJournal wiki!
 * JavaScript is used to display the current date and time on the home page and also to show the current month on the "Cooking" page.
 * A PHP linked file responds to the submit button in the feedback form on the home page. This PHP file, "process_form.php," is copied from the example in the PHP exercise doc supplied by the course.
 * A "farmJournal" MySQL database has two tables, set up in phpMyAdmin, which populate the tables on the "Cooking" and "Harvesting" pages. The links are in the corresponding php files.
-* There is no React code on the webpages. I have included the code for a "Todo" exercise that I completed (in "App.js" and "Todo.js" plus a screenshot showing how it appears on localhost) on the main branch.
+* There is no React code on the webpages. I have included the code for a "Todo" exercise that I completed ("App.js" and "Todo.js" plus a screenshot showing how it appears on localhost) on the main branch.
 * As an example of an API I put a link to Open Street Map on the Home page.
 * I have not yet deployed the website to a public server. Therefore, the main branch includes screenshots of how the pages look on localhost.
 * For version control, the branches show the stages and development of my web project, starting with the HTML exercise branch. The main branch has the summative code along with the screenshots.
