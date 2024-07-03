@@ -29,7 +29,7 @@ Welcome to the farmJournal wiki!
 * A "farmJournal" MySQL database has two tables, set up in phpMyAdmin, which populate the tables on the "Cooking" and "Harvesting" pages. The links are in the corresponding php files.
 * There is no React code on the webpages. I have included the code for a "Todo" exercise that I completed ("App.js" and "Todo.js" plus a screenshot showing how it appears on localhost) on the main branch.
 * As an example of an API I put a link to Open Street Map on the Home page.
-* I have not yet deployed the website to a public server. Therefore, the main branch includes screenshots of how the pages look on localhost.
+* I have not yet deployed the website to a public server. I have a Vercel account but I am unclear how to connect the php code to run on the server. Therefore, the main branch includes screenshots of how the pages look on localhost.
 * To track development, the branches show the stages of my web project, starting with the HTML exercise branch. The main branch has the summative code along with the screenshots.
 
 
