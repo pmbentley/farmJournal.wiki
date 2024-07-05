@@ -5,7 +5,7 @@ Welcome to the farmJournal wiki!
 * The journal tells a story of gardening and living, through four vignettes that show aspects of the experience of living on a farm in the North American Northeast.
 * The user encounters the story visually and associatively, free to choose which vignette - including maps of the area - to explore.
 ## 2. Design
-![wireframe](https://github.com/pmbentley/farmJournal/blob/mainJune22/Wireframe.png)
+![wireframe]()
 ## 3. Features
 * The project uses standard features of a main page and links to four pages showing phases of the farm year.
 * The software tools are HTML, CSS, JavaScript, PHP, MySQL, and an API link to Open Street Maps.
